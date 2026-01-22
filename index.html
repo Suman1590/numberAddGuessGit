@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Click Counter Game</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1>🎯 Click Counter Game</h1>
+        <p class="subtitle">Reach the target number without going over!</p>
+      </div>
+
+      <div class="game">
+        <div class="stats">
+          <div class="stat-box target-box">
+            <p class="stat-label">🎪 Target</p>
+            <span class="target">?</span>
+          </div>
+          <div class="stat-box current-box">
+            <p class="stat-label">✨ Current</p>
+            <span class="current">0</span>
+          </div>
+        </div>
+      </div>
+
+      <p class="message">Start clicking!</p>
+
+      <div class="button-container">
+        <div class="click-display">+0</div>
+        <div class="buttons">
+          <button class="btn btn-add">➕ Click Me!</button>
+          <button class="btn btn-reset">🔄 Reset Game</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
